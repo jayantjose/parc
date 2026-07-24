@@ -1,0 +1,305 @@
+<html>
+<head>
+<style type="text/css">
+.aboutPanHD
+{
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size:17px;
+	float:left;
+	text-align:left;
+	color:#2a588a;
+	width:99%;
+	font-weight:bold;
+	margin-bottom:8px;
+}
+.note
+{
+	margin-top:10px;
+	float:left;
+	text-align: justify;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size:13px;
+	color:#2e2d2e;
+	line-height:22px;
+}
+#vtabs5
+{
+	float:left;
+	text-align:left;
+	width:80%;
+	min-height:300px;
+}
+.vtabs 
+{
+	position: relative;  
+	border: 1px solid #efefef; 
+	background:#efefef;
+}
+.vtabs .vtabs-tab-column 
+{
+	position: absolute; 
+	left: 0; 
+	margin: 0; 
+	width: 148px; 
+	min-width: 147px;
+}
+.vtabs .vtabs-tab-column ul 
+{
+	list-style: none;
+	margin: 0px;
+	padding: 0px;
+	color: #181818;
+}
+.vtabs .vtabs-tab-column ul li.open, .vtabs .vtabs-tab-column ul li.closed 
+{
+	background-color: #fff;
+	margin: 0px;
+	padding-left: 7px;
+	padding-right: 5px;
+	padding-bottom: 5px;
+	padding-top: 5px;
+	margin-bottom: 1px;
+	min-height:15px;
+	z-index: 10;
+	text-indent:10px;
+}
+.vtabs .vtabs-tab-column ul li.closed 
+{
+	background: #efefef;
+	width:135px;
+}
+.vtabs .vtabs-tab-column ul li:hover 
+{
+	background: #fff;
+}
+.vtabs .vtabs-tab-column ul li a.open, .vtabs .vtabs-tab-column ul li a.closed 
+{
+	margin: 0px;
+	padding: 0px;
+	text-decoration: none;
+	color: #181818;
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:13px;
+}
+.vtabs .vtabs-tab-column ul li a.closed 
+{
+	color: #181818;
+}	
+.vtabs .vtabs-content-column 
+{
+	padding: 0px;
+	margin: 0px;
+}
+.vtabs .vtabs-content-column .vtabs-content-panel 
+{
+	background: #ffffff;
+	padding-left: 7px;
+	padding-right: 7px;
+	padding-top: 3px;
+	padding-bottom: 9px;
+	margin: 0px;
+	color: #181818;
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:13px;
+	z-index:1;
+}
+.ofcLctn
+{
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:16px;
+	color:#2b4faa;
+	margin-left:17px;
+	margin-top:5px;
+	margin-bottom:5px;
+	letter-spacing:1px;
+	font-weight:bold;
+}
+.dubai
+{
+	font-size:14px;
+	margin-left:4%;
+	margin-top:6.5%;
+}
+.addressSpns
+{
+	margin-left:4%;
+	text-align:left;
+}
+#adresses
+{
+	margin-left:4%;
+	line-height:23px;
+}
+.addrsClr
+{
+	color:#a5131a;
+}
+</style>
+<script type="text/javascript" src="js/jquery-1.4.1.min.js"></script>
+<script type="text/javascript" src="js/jquery-jvert-tabs-1.1.4.js"></script>
+</head>
+<body>
+<script language="javascript" type="text/javascript" src="trackme.js"></script>
+
+<h1 class="aboutPanHD">Office Location</h1>
+<script type="text/javascript">
+	$(document).ready(function(){
+			$("#vtabs5").jVertTabs({
+				equalHeights: true
+			});
+			$("input[id^=openTab]").each(function(index){
+				$(this).click(function(){
+					openTab("#vtabs6",index);
+					return false;
+				});
+			});	
+			function openTab(tabId,index){
+				$(tabId).jVertTabs('selected',index);
+			}
+		});
+</script>
+<div id="vtabs5">
+	<div>
+		<ul>
+			<li><a href="#vtabs-content-a">Dubai</a></li>
+			<li><a href="#vtabs-content-b">Jeddah</a></li>
+			<li><a href="#vtabs-content-c">Riyadh</a></li>
+			<li><a href="#vtabs-content-d">Kuwait</a></li>
+			<li><a href="#vtabs-content-e">Qatar</a></li>
+			<li><a href="#vtabs-content-f">Bahrain</a></li>
+			<li><a href="#vtabs-content-g">Oman</a></li>
+			<li><a href="#vtabs-content-h">Jordan</a></li>
+			<li><a href="#vtabs-content-i">Egypt</a></li>
+			<li><a href="#vtabs-content-j">Lebanon</a></li>
+		</ul>
+	</div>
+	<div>
+		<div id="#vtabs-content-a">
+			<h3 class="dubai">DUBAI, United Arab Emirates</h3><br>
+			<div id="adresses">
+				Sami Raffoul, General Manager<br>
+				Gulf Tower, A2 Block, 9th floor, 901<br>
+				Oud Metha Area, Dubai, P O Box 14680<br>
+				United Arab Emirates<br>
+				Main Line +971 4 3376696<br>
+				Tel +971 4 3355770<br>
+				Fax +971 4 3344456<br>
+				Email : <span class="addrsClr">parcmain@emirates.net.ae</span><br>
+				Email : <span class="addrsClr">marketing@parc.ae</span><br>
+			</div>	
+		</div>
+		<div id="#vtabs-content-b">
+			<h3 class="dubai">JEDDAH</h3><br>
+			<div id="adresses">
+				Tony Proudian, Branch Manager<br>
+				Bhagedo Center, 5/6 Floor<br>
+				Siteen Street , P O Box 52728,<br>
+				Jeddah 21573,<br>
+				Kingdom of Saudi Arabia<br>
+				Tel +966 2 6517405<br>
+				Fax +966 2 6518527<br>
+				Email: <span class="addrsClr">parcmain@parc-ksa.com</span>
+			</div>
+		</div>
+		<div id="#vtabs-content-c">
+			<h3 class="dubai">RIYADH</h3><br>
+			<div id="adresses">
+				Tony Proudian, Branch Manager<br>
+				Mosa Bin Nasser Street, Office No. 2,<br>
+				Al Siricon Bldg No. 9,<br>
+				Al Olaya - Riyadh,<br>
+				Kingdom of Saudi Arabia<br>
+				Tel +966 1 4631993<br>
+				Fax +966 1 4634118<br>
+				Email: <span class="addrsClr">parcriyadh@parc-ksa.com</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-d">
+			<h3 class="dubai">KUWAIT</h3><br>
+			<div id="adresses">
+				Khaled Shahouri, Branch Manager<br>
+				Al Rashed Complex, 2nd Floor<br>
+				Fahad Al Salam Street, P O Box 24744<br>
+				Safat 13108, Kuwait<br>
+				Tel +965 2450940/1<br>
+				Fax +965 2450786<br>
+				Email: <span class="addrsClr">main@parckwt.fasttelco.com</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-e">
+			<h3 class="dubai">QATAR</h3><br>
+			<div id="adresses">
+				Moussa M Diya, Branch Manager<br>
+				Radius Consultancy<br>
+				Al Hilal, D Ring Road<br>
+				Villa #7, Facing Al Ahli Club<br>
+				PO Box: 55544, Doha – Qatar<br>
+				Tel: +974 4762441,4762446<br>
+				Fax: +974 4762440<br>
+				Email: <span class="addrsClr">moussa@arabresearch.com</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-f">
+			<h3 class="dubai">BAHRAIN</h3><br>
+			<div id="adresses">
+				Leo Joseph, Branch Manager<br>
+				101 & 104 Salauddin Building<br>
+				Po Box 10655<br>
+				Manama - Bahrain<br>
+				Tel +973 1 7261124<br>
+				Fax +973 1 7276612<br>
+				Email: <span class="addrsClr">parcbah@batelco.com.bh</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-g">
+			<h3 class="dubai">OMAN</h3><br>
+			<div id="adresses">
+				Safwat Adly, Branch Manager<br>
+				P O Box 191, PC Code 131<br>
+				Hamriya, Muscat, Sultanate of Oman<br>
+				Tel +968 24702103<br>
+				Fax +968 24750685<br>
+				Email: <span class="addrsClr">parcoman@omantel.net.om</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-h">
+			<h3 class="dubai">JORDAN</h3><br>
+			<div id="adresses">
+				Riad Aref, Branch Manager<br>
+				Haddad Complex 5 & 6, 1ST Floor<br>
+				Wasfi Al Tal Street, Po Box 1221<br>
+				Amman 11821<br>
+				Jordan<br>
+				Tel +962 6 5514649<br>
+				Fax +962 6 5535002<br>
+				Email: <span class="addrsClr">parcjord@nets.com.jo</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-i">
+			<h3 class="dubai">EGYPT</h3><br>
+			<div id="adresses">
+				Dessouky Mustafa, Branch Manager<br>
+				Apartment No. 22, El Ansar Tower<br>
+				243 Sudan Street, El Mohadassin,<br>
+				Cairo, Egypt<br>
+				Tel +202 3044722<br>
+				Fax +202 3046602<br>
+				Email: <span class="addrsClr">parceg@starnet.com.eg</span>
+			</div>
+		</div>	
+		<div id="#vtabs-content-j">
+			<h3 class="dubai">LEBANON</h3><br>
+			<div id="adresses">
+				Amal Naim Majdalani, Branch Manager<br>
+				Noura Center, 7th Floor<br>
+				P O Box 55307, Sin El Fil<br>
+				Beirut, Lebanon<br>
+				Tel +961 1 491406<br>
+				Fax +961 1 482341<br>
+				Email: <span class="addrsClr">parc@parc-leb.com</span>
+			</div>
+		</div>	
+	</div>
+</div>    
+</body>
+</html>

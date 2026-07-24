@@ -1,0 +1,92 @@
+<?php
+	session_start();
+	include("mysession.html");
+?> 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/welcome.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>  
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Pan Arab Research Center</title>
+<link rel="shortcut icon" href="images/title.png" />
+<![if !IE]>
+	<link rel="stylesheet" type="text/css" href="css/style_not4_ie.css" media="screen" />
+<![endif]>
+<![if gte IE 6]>
+	<link rel="stylesheet" type="text/css" href="css/style4_ie.css" media="screen" />
+<![endif]>
+<script type="text/javascript" src="js/jquery.min.1.9.1.js"></script>
+<script type="text/javascript">
+	$(function() {
+		$('#mainLeftMenuUl a').click(function() {
+			$('#contentLoader').load($(this).attr('href'));
+			return false;
+		});
+	});       
+</script>
+<link href="jquery.mCustomScrollbar.css" rel="stylesheet" />	
+<script>!window.jQuery && document.write(unescape('%3Cscript src="../js/minified/jquery-1.9.1.min.js"%3E%3C/script%3E'))</script>
+<script src="jquery.mCustomScrollbar.concat.min.js"></script>
+<script>
+	(function($){       
+		$(window).load(function(){
+			$("#content_1").mCustomScrollbar({
+				scrollButtons:{
+					enable:true
+				}
+			});
+		});
+	})(jQuery);
+</script>
+</head>
+<body>
+
+<script language="javascript" type="text/javascript" src="trackme.js"></script>
+
+<div id="topLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion3" -->
+<div id="top">
+  <div id="topWrapper">
+    	<a href="index.html"><img src="images/panLogo.jpg" class="logoImg" /></a>
+        <div id="topRightSocial">
+        	<img src="images/arabicLink.png" style="visibility:hidden;" />
+          	<div id="socialLink">
+                <a href="index.html" class="homeLink"><img src="images/home_icon.png" /></a>
+            </div>
+        </div>   
+		<div id="mainMenu">
+        	<ul class="mainMenuUl">
+            	<li><a href="aboutUs.html" class="unsel">ABOUT US</a></li>
+                <li><a href="marketingResearch.html" class="unsel">MARKETING RESEARCH</a></li>
+                <li><a href="mediaResearch.html" class="unsel">MEDIA RESEARCH</a></li>
+                <li><a href="syndicatedResearch.html" class="unsel">SYNDICATED RESEARCH</a></li>
+                <li><a href="knowledgeBase.html" class="unsel">KNOWLEDGE BASE</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="EditRegion2" -->
+<div id="aboutBanner">
+  <div id="aboutBannerWrapper">
+    	<img src="images/BannerAbout.jpg" />
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<div id="WhiteLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion1" -->
+<div id="welcomeMiddle">
+	<div id="welcomeMiddleWrapper">
+    	<h1 class="welcomeHead">Welcome To Pan Arab Research Center</h1>
+    	<p class="welcomePara">Pioneering Marketing Research in the Arab world with over 30 years of practiced regional insight and a workforce of 400 plus dedicated research professionals, PARC is a research house devoted exclusively to the needs and research requirements of businesses in its home grounds.</p>
+        <p class="welcomePara">Born in the Arab world for the Arab world we understand the pulse of indigenous markets in terms of lifestyles, values and economic trends like no one else.</p>
+        <p class="welcomePara">We are unrelenting contributors of marketing information, audience measurement, and business media products and services striving incessantly to offer most comprehensive research solutions for the needs of our clients.</p>
+        <p class="welcomePara">Headquartered in Dubai, PARC operates in 13 markets with 11 offices across the GCC and Levant Region. Our portfolio includes: ad-hoc and syndicated studies focused on usage and attitudes, psychodynamic qualitative research, media monitoring & research services and opinion polling.</p>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<?php include_once("footer.html"); ?>
+<a href="contacts.html" class="contactMainLink">&nbsp;</a>
+</body>
+<!-- InstanceEnd --></html>

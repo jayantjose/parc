@@ -1,0 +1,76 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+      
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Pan Arab Research Center</title>
+<link rel="shortcut icon" href="../images/title.png" />
+<![if !IE]>
+	<link rel="stylesheet" type="text/css" href="../css/style_not4_ie.css" media="screen" />
+<![endif]>
+<![if gte IE 6]>
+	<link rel="stylesheet" type="text/css" href="../css/style4_ie.css" media="screen" />
+<![endif]>
+<script type="text/javascript" src="../js/jquery.min.1.9.1.js"></script>
+</head> 
+<body>
+<div id="topLine">
+</div>
+<!-- TemplateBeginEditable name="EditRegion3" -->                     
+<div id="top">
+	<div id="topWrapper"> 
+    	<a href="../index.html"><img src="../images/panLogo.jpg" class="logoImg" /></a>
+        <div id="topRightSocial">
+        	<img src="../images/arabicLink.png" style="visibility:hidden;" />  
+          	<div id="socialLink">
+           
+            </div>
+        </div>   
+        <div id="mainMenu">                     
+        	<ul class="mainMenuUl">
+       	    	<li><a href="../aboutUs.html">ABOUT US</a></li>
+                <li><a href="../marketingResearch.html">MARKETING RESEARCH</a></li>
+                <li><a href="../mediaResearch.html">MEDIA RESEARCH</a></li>
+                <li><a href="../syndicatedResearch.html">SYNDICATED RESEARCH</a></li>
+                <li><a href="../knowledgeBase.html">KNOWLEDGE BASE</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- TemplateEndEditable -->
+<!-- TemplateBeginEditable name="EditRegion2" -->
+<div id="aboutBanner">
+	<div id="aboutBannerWrapper">
+    	<img src="../images/BannerAbout.jpg" />
+    </div>
+</div>
+<!-- TemplateEndEditable -->
+<div id="WhiteLine">
+</div>
+<!-- TemplateBeginEditable name="EditRegion1" -->
+<div id="aboutMiddle">
+	<div id="aboutMiddleWrapper">
+    </div>
+</div>
+<!-- TemplateEndEditable -->
+<div id="footer">
+	<div id="footerWrapper">                        
+    	<div id="copyRgt">
+        	<h1 class="bottomEmail" style="margin-bottom:10px;">Quick Links</h1>
+        	<a href="../index.html">HOME</a> | <a href="../aboutUs.html">ABOUT US</a> | <a href="../marketingResearch.html">MARKETING RESEARCH</a> | <a href="../mediaResearch.html">MEDIA RESEARCH</a> | <a href="../syndicatedResearch.html">SYNDICATED RESEARCH</a> | <a href="knowledgeBase.html">KNOWLEDGE BASE</a> | <a href="../career.html">CAREES</a> | <a href="../missions.html">MISSION</a> | <a href="../contacts.html">CONTACT US</a>
+        </div>
+        <div id="footerEmail">
+        	<h1 class="bottomEmail">Email</h1>
+			<a href="mailto:marketing@parc.ae?subject=Sales%20Query&amp;body=I%20am%20interested%20in%20your%20products"  class="bottomEmailID" style="text-decoration:none;">marketing@parc.ae</a>
+        </div>
+        <div id="footerCntacts">
+        	<h1 class="bottomEmail">Quick Contact </h1>
+			Main Line : +971 4 3376696<br />
+			Tel : +9714 4534714
+        </div> 
+        <span class="terms" >© 2013 PARC. All Rights Reserved. <a href="termsofUse.html" class="termsUse">Terms of use</a></span>
+    </div>      
+</div>
+<a href="contacts.html" class="contactMainLink">&nbsp;</a>
+</body>
+</html>

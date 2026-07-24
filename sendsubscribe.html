@@ -1,0 +1,25 @@
+<?php
+	if(isset($_REQUEST['email']) && isset($_REQUEST['updateSingBtn'])) {
+		if(strlen(trim($_REQUEST['email'])) >0) {
+				// Mail Module
+				include_once("my_sendmail.html");
+				$msg = "Hello,<br><br>" . "A new user like to Receive Regular Updates from PARC in." . $_REQUEST['htmlText'] . " Format. <br><br>";
+				$msg .= "<u><b>Information about your visitor:</b></u><br><br>".
+				$msg .= "Email Id: " . $_REQUEST['email'];
+				$msg .= "<br><br>Regards<br><br><br><br>";
+				
+				$to = "marketing@parc.ae";
+				$cc = "";
+				$bcc = "";
+				$rv = mail_attachment ("From: Website Administrator <admin@arabresearch.com>" , $to, $cc, $bcc, "ArabResearch.com - New Subscription",$msg , "");
+				// End of Mail Module
+				echo "mail send";
+		}
+		else {
+			echo "mail send failed 2";
+		}
+	}
+	else {
+		echo "mail send failed 1";
+	}
+?>

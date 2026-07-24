@@ -1,0 +1,413 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/About.dwt" codeOutsideHTMLIsLocked="false" -->
+      
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Pan Arab Research Center</title>
+<link rel="shortcut icon" href="images/title.png" />
+<![if !IE]>
+	<link rel="stylesheet" type="text/css" href="css/style_not4_ie.css" media="screen" />
+<![endif]>
+<![if gte IE 6]>
+	<link rel="stylesheet" type="text/css" href="css/style4_ie.css" media="screen" />
+<![endif]>
+<script type="text/javascript" src="js/jquery.min.1.9.1.js"></script>
+</head> 
+<body>
+
+<script language="javascript" type="text/javascript" src="trackme.js"></script>
+
+<div id="topLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion3" -->   
+<div id="top">
+  <div id="topWrapper">
+    	<a href="index.html"><img src="images/panLogo.jpg" class="logoImg" /></a>
+        <div id="topRightSocial">
+        	<img src="images/arabicLink.png" style="visibility:hidden;" />
+          	<div id="socialLink">
+                <a href="index.html" class="homeLink"><img src="images/home_icon.png" /></a>
+            </div>
+        </div>
+        <div id="mainMenu">
+        	<ul class="mainMenuUl">
+       	    	<li><a href="aboutUs.html" class="selected">ABOUT US</a></li>
+                <li><a href="marketingResearch.html" class="unsel">MARKETING RESEARCH</a></li>
+                <li><a href="mediaResearch.html" class="unsel">MEDIA RESEARCH</a></li>
+                <li><a href="syndicatedResearch.html" class="unsel">SYNDICATED RESEARCH</a></li>
+                <li><a href="knowledgeBase.html" class="unsel">KNOWLEDGE BASE</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="EditRegion2" -->
+<div id="aboutBanner">
+	<div id="aboutBannerWrapper">
+    	<img src="images/BannerAbout.jpg" />
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<div id="WhiteLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion1" -->
+<div id="aboutMiddle">
+	<div id="aboutMiddleWrapper">
+    	<div id="mainLeftDiv">
+            <div id="mainLeftMenu">
+                <h1 class="aboutHd">ABOUT US</h1>
+                <ul id="mainLeftMenuUl">
+                    <li><a class="other" href="aboutUs.html">Company Profile</a></li>
+                    <li><a class="other" href="missions.html">Mission</a></li>
+                    <li><a class="other" href="location.html">Office Location</a></li>
+                    <li><a class="other" href="career.html">Careers</a></li>
+                    <li><a class="other" href="contacts.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div id="quickAcessDiv">
+            	<h1 class="aboutHd">QUICK ACCESS</h1>
+                <h4 class="mainHd41">ACCESS</h4>
+                <ul class="accessMenu">
+                	<li><a href="http://www.arabdemog.com">Newslog</a></li>
+                    <li><a href="">Weblog</a></li>
+                </ul>
+                <h4 class="mainHd4">DOWNLOADS</h4>
+                <ul class="accessMenu">
+                	<li><a href="knowledgeBase.html#parcProfDiv">PARC Profile</a></li>
+                    <li><a href="knowledgeBase.html#tgaDiv">Target Group Index</a></li>
+                    <li><a href="knowledgeBase.html#nprDiv">News and PR Monitoring</a></li>
+                    <li><a href="knowledgeBase.html#tvarDiv">TV Audience Ratings</a></li>
+                    <li><a href="knowledgeBase.html#amrDiv">Advertising Monitoring Reports</a></li>
+                </ul>
+                <h4 class="mainHd4">BECOME SHOPPER</h4>
+                <ul class="accessMenu">
+                	<li><a href="http://www.arabdemog.com/reg/reg.pl">Shopper</a></li>
+                </ul>
+            </div>
+            <div id="updateSignUp">
+				<h3 class="mainHd3"><span class="bold">Sign-Up Now</span> to Receive Regular Updates</h3>
+                <form name="updateSignForm" action="sendSignMail.html?page=location.html" method="post">
+                	<div id="radio">
+                    	<input type="radio" name="htmlText" value="html" /> HTML
+                        <input type="radio" name="htmlText" value="plainText" /> Plain Text
+                    </div>
+                    <input type="text" name="email" class="textGlow" value="Enter Your email" onfocus="(this.value == 'Enter Your email') && (this.value = '')" onblur="(this.value == '') && (this.value = 'Enter Your email')"  />
+                    <div id="signupfont">                   	
+                    	<?php
+							if(isset($_REQUEST['msg'])) 
+							{
+								echo $_REQUEST['msg'];
+							}
+						?>
+                    </div>
+                    <input type="submit" name="updateSingBtn" value="Sign Up" class="updateSingBtn" />
+                </form>
+            </div>
+        </div>
+        <div id="contentLoader">
+        	<h1 class="aboutPanHD">Office Location</h1>
+            <script type="text/javascript" src="js/jquery-1.4.1.min.js"></script>
+			<script type="text/javascript" src="js/jquery-jvert-tabs-1.1.4.js"></script>
+			<script type="text/javascript">
+                $(document).ready(function(){
+                        $("#vtabs5").jVertTabs({
+                            equalHeights: true
+                        });
+                        $("input[id^=openTab]").each(function(index){
+                            $(this).click(function(){
+                                openTab("#vtabs6",index);
+                                return false;
+                            });
+                        });	
+                        function openTab(tabId,index){
+                            $(tabId).jVertTabs('selected',index);
+                        }
+                    });
+            </script>
+            <style type="text/css">
+				.aboutPanHD
+				{
+					font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+					font-size:17px;
+					float:left;
+					text-align:left;
+					color:#2a588a;
+					width:99%;
+					font-weight:bold;
+					margin-bottom:8px;
+				}
+				.note
+				{
+					margin-top:10px;
+					float:left;
+					text-align: justify;
+					font-family: Tahoma, Geneva, sans-serif;
+					font-size:13px;
+					color:#2e2d2e;
+					line-height:22px;
+				}
+				#vtabs5
+				{
+					float:left;
+					text-align:left;
+					width:80%;
+					min-height:300px;
+				}
+				.vtabs 
+				{
+					position: relative;  
+					border: 1px solid #efefef; 
+					background:#efefef;
+				}
+				.vtabs .vtabs-tab-column 
+				{
+					position: absolute; 
+					left: 0; 
+					margin: 0; 
+					width: 148px; 
+					min-width: 147px;
+				}
+				.vtabs .vtabs-tab-column ul 
+				{
+					list-style: none;
+					margin: 0px;
+					padding: 0px;
+					color: #181818;
+				}
+				.vtabs .vtabs-tab-column ul li.open, .vtabs .vtabs-tab-column ul li.closed 
+				{
+					background-color: #fff;
+					margin: 0px;
+					padding-left: 7px;
+					padding-right: 5px;
+					padding-bottom: 5px;
+					padding-top: 5px;
+					margin-bottom: 1px;
+					min-height:15px;
+					z-index: 10;
+					text-indent:10px;
+				}
+				.vtabs .vtabs-tab-column ul li.closed 
+				{
+					background: #efefef;
+					width:135px;
+				}
+				.vtabs .vtabs-tab-column ul li:hover 
+				{
+					background: #fff;
+				}
+				.vtabs .vtabs-tab-column ul li a.open, .vtabs .vtabs-tab-column ul li a.closed 
+				{
+					margin: 0px;
+					padding: 0px;
+					text-decoration: none;
+					color: #181818;
+					font-family:Tahoma, Geneva, sans-serif;
+					font-size:13px;
+				}
+				.vtabs .vtabs-tab-column ul li a.closed 
+				{
+					color: #181818;
+				}	
+				.vtabs .vtabs-content-column 
+				{
+					padding: 0px;
+					margin: 0px;
+				}
+				.vtabs .vtabs-content-column .vtabs-content-panel 
+				{
+					background: #ffffff;
+					padding-left: 7px;
+					padding-right: 7px;
+					padding-top: 3px;
+					padding-bottom: 9px;
+					margin: 0px;
+					color: #181818;
+					font-family:Tahoma, Geneva, sans-serif;
+					font-size:13px;
+					z-index:1;
+				}
+				.ofcLctn
+				{
+					font-family:Tahoma, Geneva, sans-serif;
+					font-size:16px;
+					color:#2b4faa;
+					margin-left:17px;
+					margin-top:5px;
+					margin-bottom:5px;
+					letter-spacing:1px;
+					font-weight:bold;
+				}
+				.dubai
+				{
+					font-size:14px;
+					margin-left:4%;
+					margin-top:6.5%;
+				}
+				.addressSpns
+				{
+					margin-left:4%;
+					text-align:left;
+				}
+				#adresses
+				{
+					margin-left:4%;
+					line-height:23px;
+				}
+				.addrsClr
+				{
+					color:#a5131a;
+				}
+			</style>
+            <div id="vtabs5">
+                <div>
+                    <ul>
+                        <li><a href="#vtabs-content-a">Dubai</a></li>
+                        <!-- <li><a href="#vtabs-content-b">Jeddah</a></li>
+                        <li><a href="#vtabs-content-c">Riyadh</a></li>
+                        <li><a href="#vtabs-content-d">Kuwait</a></li>
+                        <li><a href="#vtabs-content-e">Qatar</a></li>
+                        <li><a href="#vtabs-content-f">Bahrain</a></li>
+                        <li><a href="#vtabs-content-g">Oman</a></li>
+                        <li><a href="#vtabs-content-h">Jordan</a></li>
+                        <li><a href="#vtabs-content-i">Egypt</a></li>
+                        <li><a href="#vtabs-content-j">Lebanon</a></li> -->
+                    </ul>
+                </div>
+                <div>
+                    <div id="#vtabs-content-a">
+                        <h3 class="dubai">DUBAI, United Arab Emirates</h3><br>
+                        <div id="adresses">
+                            Sami Raffoul, General Manager<br>
+                            <!-- Gulf Tower, A2 Block, 9th floor, 901<br>
+                            Oud Metha Area, Dubai, P O Box 14680<br> -->
+                            United Arab Emirates<br>
+                            <!-- Main Line +971 4 3376696<br> -->
+                            Tel +971 50 378 3181<br>
+                            <!-- Fax +971 4 3344456<br> -->
+                            Email : <span class="addrsClr">raffoul@arabresearch.com</span><br>
+                            Email : <span class="addrsClr">marketing@arabresearch.com</span><br>
+                            Email : <span class="addrsClr">omnibus@arabresearch.com</span><br>
+                        </div>	
+                    </div>
+                    <!-- <div id="#vtabs-content-b">
+                        <h3 class="dubai">JEDDAH</h3><br>
+                        <div id="adresses">
+                            Tony Proudian, Branch Manager<br>
+                            Bhagedo Center, 5/6 Floor<br>
+                            Siteen Street , P O Box 52728,<br>
+                            Jeddah 21573,<br>
+                            Kingdom of Saudi Arabia<br>
+                            Tel +966 2 6517405<br>
+                            Fax +966 2 6518527<br>
+                            Email: <span class="addrsClr">parcmain@parc-ksa.com</span>
+                        </div>
+                    </div>
+                    <div id="#vtabs-content-c">
+                        <h3 class="dubai">RIYADH</h3><br>
+                        <div id="adresses">
+                            Tony Proudian, Branch Manager<br>
+                            Mosa Bin Nasser Street, Office No. 2,<br>
+                            Al Siricon Bldg No. 9,<br>
+                            Al Olaya - Riyadh,<br>
+                            Kingdom of Saudi Arabia<br>
+                            Tel +966 1 4631993<br>
+                            Fax +966 1 4634118<br>
+                            Email: <span class="addrsClr">parcriyadh@parc-ksa.com</span>
+                        </div>
+                    </div>	
+                    <div id="#vtabs-content-d">
+                        <h3 class="dubai">KUWAIT</h3><br>
+                        <div id="adresses">
+                            Khaled Shahouri, Branch Manager<br>
+                            Al Rashed Complex, 2nd Floor<br>
+                            Fahad Al Salam Street, P O Box 24744<br>
+                            Safat 13108, Kuwait<br>
+                            Tel +965 2450940/1<br>
+                            Fax +965 2450786<br>
+                            Email: <span class="addrsClr">main@parckwt.fasttelco.com</span>
+                        </div>
+                    </div>	
+                    <div id="#vtabs-content-e">
+                        <h3 class="dubai">QATAR</h3><br>
+                        <div id="adresses">
+                            Naoum El Deeb, Branch Manager<br>
+                            Radius Consultancy<br>
+                            Hamad Street, Arab bank Building, Floor 6<br>
+                            PO Box: 55544, Doha – Qatar<br>
+                            Tel: +974 44762441, +974 44762446<br>
+                            Fax: +974 44762440<br>
+                            Email: <span class="addrsClr">parcqatar@arabresearch.com</span>
+                        </div>                        
+                    </div>	
+                    <div id="#vtabs-content-f">
+                        <h3 class="dubai">BAHRAIN</h3><br>
+                        <div id="adresses">
+                            Leo Joseph, Branch Manager<br>
+                            101 & 104 Salauddin Building<br>
+                            Po Box 10655<br>
+                            Manama - Bahrain<br>
+                            Tel +973 1 7261124<br>
+                            Fax +973 1 7276612<br>
+                            Email: <span class="addrsClr">parcbah@batelco.com.bh</span>
+                        </div>
+                    </div>	
+                    <div id="#vtabs-content-g">
+                        <h3 class="dubai">OMAN</h3><br>
+                        <div id="adresses">
+                            Safwat Adly, Branch Manager<br>
+                            P O Box 191, PC Code 131<br>
+                            Hamriya, Muscat, Sultanate of Oman<br>
+                            Tel +968 24702103<br>
+                            Fax +968 24750685<br>
+                            Email: <span class="addrsClr">parcoman@arabresearch.com</span>
+                        </div>
+                    </div>	
+                    <div id="#vtabs-content-h">
+                        <h3 class="dubai">JORDAN</h3><br>
+                        <div id="adresses">
+                            Ibrahim Hammami, Branch Manager<br>
+                            Haddad Complex 5 & 6, 1ST Floor<br>
+                            Wasfi Al Tal Street, Po Box 1221<br>
+                            Amman 11821<br>
+                            Jordan<br>
+                            Tel +962 6 5514649<br>
+                            Fax +962 6 5535002<br>
+                            Email: <span class="addrsClr">parcjord@nets.com.jo</span>
+                        </div>
+                    </div>	
+                    <div id="#vtabs-content-i">
+                        <h3 class="dubai">EGYPT</h3><br>
+                        <div id="adresses">
+                            Dessouky Mustafa, Branch Manager<br>
+                            Apartment No. 22, El Ansar Tower<br>
+                            243 Sudan Street, El Mohadassin,<br>
+                            Cairo, Egypt<br>
+                            Tel +202 33022850/3<br>
+                            Fax +202 3046602<br>
+                            Email: <span class="addrsClr">parceg@arabresearch.com </span>
+                        </div>
+                    </div>	
+                    <div id="#vtabs-content-j">
+                        <h3 class="dubai">LEBANON</h3><br>
+                        <div id="adresses">
+                            Amal Naim Majdalani, Branch Manager<br>
+                            Noura Center, 7th Floor<br>
+                            P O Box 55307, Sin El Fil<br>
+                            Beirut, Lebanon<br>
+                            Tel +961 1 491406<br>
+                            Fax +961 1 482341<br>
+                            Email: <span class="addrsClr">parc@parc-leb.com</span>
+                        </div>
+                    </div>	 -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<?php include_once("footer.html"); ?>
+<a href="contacts.html" class="contactMainLink">&nbsp;</a>
+</body>
+<!-- InstanceEnd --></html>

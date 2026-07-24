@@ -1,0 +1,101 @@
+<?php
+	session_start();
+
+	$err="";
+	if(!isset($_REQUEST['contactBtn']))	{
+			$err= "error; you need to submit the form!";
+	}
+	$pg= "contacts.html";
+	$poststat = 0;
+	
+	$mail_Message = "";
+	
+	if(isset($_REQUEST['fst_name'])) $mail_Message 	 .= "<br>Name: " . mysql_escape_string($_REQUEST['fst_name']);
+	if(isset($_REQUEST['lst_name'])) $mail_Message 	 .= "<br>Last Name: " . mysql_escape_string($_REQUEST['lst_name']);
+	if(isset($_REQUEST['email_Id'])) $mail_Message 	 .= "<br>Email: " . mysql_escape_string($_REQUEST['email_Id']);
+	if(isset($_REQUEST['mob_no'])) $mail_Message 	 .= "<br>Mobile: " . mysql_escape_string($_REQUEST['mob_no']);
+	if(isset($_REQUEST['cmp_name'])) $mail_Message 	 .= "<br>Company Name: " . mysql_escape_string($_REQUEST['cmp_name']);
+	if(isset($_REQUEST['query_about'])) $mail_Message.= "<br>I am inquiring about: " . mysql_escape_string($_REQUEST['query_about']);
+	if(isset($_REQUEST['adrs'])) $mail_Message 		 .= "<br>Address: " . mysql_escape_string($_REQUEST['adrs']);
+	if(isset($_REQUEST['city'])) $mail_Message 		 .= "<br>City: " . mysql_escape_string($_REQUEST['city']);
+	if(isset($_REQUEST['state'])) $mail_Message 	 .= "<br>State: " . mysql_escape_string($_REQUEST['state']);
+	if(isset($_REQUEST['pin_code'])) $mail_Message 	 .= "<br>Pincode: " . mysql_escape_string($_REQUEST['pin_code']);
+	if(isset($_REQUEST['country'])) $mail_Message 	 .= "<br>Country: " . mysql_escape_string($_REQUEST['country']);
+	if(isset($_REQUEST['masg'])) $mail_Message 		 .= "<br>Comments: " . mysql_escape_string($_REQUEST['masg']);
+	if(isset($_REQUEST['htmlText'])) $mail_Message   .= "<br>Subscribe to our Newsletters: " . mysql_escape_string($_REQUEST['htmlText']);
+	if(isset($_REQUEST['check2'])) $mail_Message 	 .= "<br>Multi-Media Surveys: " . mysql_escape_string($_REQUEST['check2']);
+	if(isset($_REQUEST['check3'])) $mail_Message 	 .= "<br>Omnibus: " . mysql_escape_string($_REQUEST['check3']);
+	if(isset($_REQUEST['check4'])) $mail_Message 	 .= "<br>Target Group Index: " . mysql_escape_string($_REQUEST['check4']);
+	if(isset($_REQUEST['check5'])) $mail_Message 	 .= "<br>Ad-Spend Analysis: " . mysql_escape_string($_REQUEST['check5']);
+	if(isset($_REQUEST['check6'])) $mail_Message 	 .= "<br>TV Audience Ratings: " . mysql_escape_string($_REQUEST['check6']);
+	if(isset($_REQUEST['check7'])) $mail_Message 	 .= "<br>General Updates: " . mysql_escape_string($_REQUEST['check7']);
+
+
+// Save to Contact XML File
+	$contactFile = "xml/contact.xml";
+
+	$xml = new DOMDocument();
+
+	$nodeID=1;
+	if(file_exists($contactFile)) {
+		$xml->load($contactFile);
+		$nodes = $xml->getElementsByTagName('Name') ;
+		$nodeID = $nodes->length;
+		$nodeID++;
+		$root_node = $xml->documentElement;
+	}
+	else {
+		$root_node = $xml->createElement("contacts");
+	}
+
+	$xml_contact = $xml->createElement("contact");
+	$xml_id = $xml->createElement("id",$nodeID);
+	$xml_name = $xml->createElement("Name",mysql_escape_string($_REQUEST['fst_name']));
+	$xml_email = $xml->createElement("Email",mysql_escape_string($_REQUEST['email_Id']));
+	$xml_message = $xml->createElement("Date",date("Y-m-d H:i:s"));
+	$xml_date = $xml->createElement("Message",$mail_Message);
+
+	$xml_contact->appendChild( $xml_id );
+	$xml_contact->appendChild( $xml_name );
+	$xml_contact->appendChild( $xml_email );
+	$xml_contact->appendChild( $xml_date );
+	$xml_contact->appendChild( $xml_message );
+
+	$root_node->appendChild( $xml_contact );
+
+	$xml->appendChild( $root_node );
+
+	$xml->save($contactFile);
+
+
+
+	
+	//Validate first
+	if(strlen(trim($_REQUEST['email_Id'])) <=0 || strlen(trim($_REQUEST['fst_name'])) <=0 ) {
+		$err= "Email and Name columns are mandatory!";
+	}
+	else {
+		// Mail Module
+		include_once("my_sendmail.html");
+		$msg = "Hello,<br><br>" . "A new contact request recieved. <br><br>";
+		$msg .= "<u><b>Information about your visitor:</b></u><br><br>";
+		$msg .= $mail_Message;
+		
+		$msg .= "<br><br>Regards<br><br><br><br>";
+		
+		$to = "marketing@parc.ae";
+		$cc = "";
+		$bcc = "jayant.jose@gmail.com";
+
+		$rv = mail_attachment ("From: Website Administrator <admin@arabresearch.com>" , $to, $cc, $bcc, "ArabResearch.com - New Contact Request",$msg , "");
+		// End of Mail Module
+		if($rv==1) {
+			$poststat =1;
+			header("location:". $pg ."?posted=". $poststat);
+			exit;
+		}
+	}
+
+	header("location:". $pg ."?contmsg=" . $err);
+
+?> 

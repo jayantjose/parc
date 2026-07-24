@@ -1,0 +1,286 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/About.dwt" codeOutsideHTMLIsLocked="false" -->
+      
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Pan Arab Research Center</title>
+<link rel="shortcut icon" href="images/title.png" />
+<![if !IE]>
+	<link rel="stylesheet" type="text/css" href="css/style_not4_ie.css" media="screen" />
+<![endif]>
+<![if gte IE 6]>
+	<link rel="stylesheet" type="text/css" href="css/style4_ie.css" media="screen" />
+<![endif]>
+<script type="text/javascript" src="js/jquery.min.1.9.1.js"></script>
+</head> 
+<body>
+
+<script language="javascript" type="text/javascript" src="trackme.js"></script>
+
+<div id="topLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion3" -->   
+<div id="top">
+  <div id="topWrapper">
+    	<a href="index.html"><img src="images/panLogo.jpg" class="logoImg" /></a>
+        <div id="topRightSocial">
+        	<img src="images/arabicLink.png" style="visibility:hidden;" />
+          	<div id="socialLink">
+                <a href="index.html" class="homeLink"><img src="images/home_icon.png" /></a>
+            </div>
+        </div>
+        <div id="mainMenu">
+        	<ul class="mainMenuUl">
+       	    	<li><a href="aboutUs.html" class="selected">ABOUT US</a></li>
+                <li><a href="marketingResearch.html" class="unsel">MARKETING RESEARCH</a></li>
+                <li><a href="mediaResearch.html" class="unsel">MEDIA RESEARCH</a></li>
+                <li><a href="syndicatedResearch.html" class="unsel">SYNDICATED RESEARCH</a></li>
+                <li><a href="knowledgeBase.html" class="unsel">KNOWLEDGE BASE</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="EditRegion2" -->
+<div id="aboutBanner">
+	<div id="aboutBannerWrapper">
+    	<img src="images/BannerAbout.jpg" />
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<div id="WhiteLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion1" -->
+<div id="aboutMiddle">
+	<div id="aboutMiddleWrapper">
+    	<div id="mainLeftDiv">
+            <div id="mainLeftMenu">
+                <h1 class="aboutHd">ABOUT US</h1>
+                <ul id="mainLeftMenuUl">
+                    <li><a class="other" href="aboutUs.html">Company Profile</a></li>
+                    <li><a class="other" href="missions.html">Mission</a></li>
+                    <li><a class="other" href="location.html">Office Location</a></li>
+                    <li><a class="other" href="career.html">Careers</a></li>
+                    <li><a class="other" href="contacts.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div id="quickAcessDiv">
+            	<h1 class="aboutHd">QUICK ACCESS</h1>
+                <h4 class="mainHd41">ACCESS</h4>
+                <ul class="accessMenu">
+                	<li><a href="http://www.arabdemog.com">Newslog</a></li>
+                    <li><a href="">Weblog</a></li>
+                </ul>
+                <h4 class="mainHd4">DOWNLOADS</h4>
+                <ul class="accessMenu">
+                	<li><a href="knowledgeBase.html#parcProfDiv">PARC Profile</a></li>
+                    <li><a href="knowledgeBase.html#tgaDiv">Target Group Index</a></li>
+                    <li><a href="knowledgeBase.html#nprDiv">News and PR Monitoring</a></li>
+                    <li><a href="knowledgeBase.html#tvarDiv">TV Audience Ratings</a></li>
+                    <li><a href="knowledgeBase.html#amrDiv">Advertising Monitoring Reports</a></li>
+                </ul>
+                <h4 class="mainHd4">BECOME SHOPPER</h4>
+                <ul class="accessMenu">
+                	<li><a href="http://www.arabdemog.com/reg/reg.pl">Shopper</a></li>
+                </ul>
+            </div>
+            <div id="updateSignUp">
+				<h3 class="mainHd3"><span class="bold">Sign-Up Now</span> to Receive Regular Updates</h3>
+                <form name="updateSignForm" action="sendSignMail.html?page=contacts.html" method="post">
+                	<div id="radio">
+                    	<input type="radio" name="htmlText" value="html" /> HTML
+                        <input type="radio" name="htmlText" value="plainText" /> Plain Text
+                    </div>
+                    <input type="text" name="email" class="textGlow" value="Enter Your email" onfocus="(this.value == 'Enter Your email') && (this.value = '')" onblur="(this.value == '') && (this.value = 'Enter Your email')"  />
+                    <div id="signupfont">                   	
+                    	<?php
+							if(isset($_REQUEST['msg'])) 
+							{
+								echo $_REQUEST['msg'];
+							}
+						?>
+                    </div>
+                    <input type="submit" name="updateSingBtn" value="Sign Up" class="updateSingBtn" />
+                </form>
+            </div>
+        </div>
+		<script type="text/javascript">
+			function validate()
+				{
+				  var rv=true; 
+				   if( document.contact_Form.fst_name.value == "" ) {
+					 alert( "Please provide your first name!" );
+					 document.contact_Form.fst_name.focus() ;
+					 return false;
+				   }
+				   if( document.contact_Form.lst_name.value == "" ) {
+					 alert( "Please provide your last name!" );
+					 document.contact_Form.lst_name.focus() ;
+					 return false;
+				   }
+				   var emailID = document.getElementById('email_Id').value;
+				   atpos = emailID.indexOf("@");
+				   dotpos = emailID.lastIndexOf(".");
+					if (atpos < 1 || ( dotpos - atpos < 2 )) 
+					{
+						alert("Please enter correct email ID")
+						document.contact_Form.email_Id.focus() ;
+						return false;
+					}
+				   if( document.contact_Form.mob_no.value == "" ||
+						   isNaN( document.contact_Form.mob_no.value ) ||
+						   document.contact_Form.mob_no.value.length <= 5 ) 
+				   {
+					 alert( "Please provide phone no in the format #####." );
+					 return false;
+				   }
+				   if( document.contact_Form.cmp_name.value == "" ) {
+					 alert( "Please provide your company name!" );
+					 document.contact_Form.cmp_name.focus() ;
+					 return false;
+				   }
+				   if( document.contact_Form.country.value == "" ) {
+					 alert( "Please provide your country!" );
+					 document.contact_Form.country.focus() ;;
+					 return false;
+				   }
+				   if( rv==true ) {
+					document.contact_Form.submit();
+				   }
+				}
+		</script>
+        <div id="contentLoader">
+        	<h1 class="aboutPanHD">Contact Us</h1>
+            
+            	<?php
+				if(!isset($_REQUEST['posted'])) {
+            	?>
+                <form name="contact_Form" action="sendcontactUs.html" method="post">
+                    <table class="contactTbl">
+                      <tr>
+                        <td><span class="contactTblSpan">First Name</span> <span class="red22">*</span> </td>
+                        <td><span class="contactTblSpan">Last Name</span> <span class="red22">*</span> </td>
+                      </tr>
+                      <tr>
+                        <td><input type="text" name="fst_name" class="contactTblTd" ></td>
+                        <td><input type="text" name="lst_name" class="contactTblTd" ></td>
+                      </tr>
+                      <tr>
+                        <td><span class="contactTblSpan">Email</span> <span class="red22">*</span> </td>
+                        <td><span class="contactTblSpan">Phone/Mobile</span> <span class="red22">*</span></td>
+                      </tr>
+                      <tr>
+                        <td><input type="text" name="email_Id" id="email_Id" class="contactTblTd" ></td>
+                        <td><input type="text" name="mob_no" class="contactTblTd" ></td>
+                      </tr>
+                      <tr>
+                        <td><span class="contactTblSpan">Company Name</span> <span class="red22">*</span> </td>
+                        <td><span class="contactTblSpan">I am inquiring about</span> </td>
+                      </tr>
+                      <tr>
+                        <td><input type="text" name="cmp_name" class="contactTblTd" ></td>
+                        <td>
+                            <select name="query_about" class="contactTblSelect">
+                                <option>Please Select</option>
+                                <option value="quantitative">Quantitative</option>
+                                <option value="qualitative">Qualitative</option>
+                                <option value="media_research">Media Research</option>
+                                <option value="advertising_monitoring">Advertising Monitoring</option>
+                                <option value="PR_monitoring">PR Monitoring</option>
+                                <option value="omnibus">Omnibus</option>
+                                <option value="tgi">TGI</option>
+                            </select> 
+                        </td>
+                      </tr>
+                      <tr>
+                        <td><span class="contactTblSpan">Address</span></td>
+                        <td><span class="contactTblSpan">City</span></td>
+                      </tr>
+                      <tr>
+                        <td>
+                            <textarea rows="5" cols="16" class="contactTblTxa" value="Address ..." onfocus="(this.value == 'Address ...') && (this.value = '')" onblur="(this.value == '') && (this.value = 'Address ...')" name="adrs" >Address ...</textarea>
+                        </td>
+                        <td style="vertical-align:top;">
+                            <input type="text" name="city" class="contactTblTd"><br>
+                            <span class="contactTblSpan">State</span><br>
+                            <input type="text" name="state" class="contactTblTd" >
+                        </td>
+                      </tr>
+                      <tr>
+                        <td><span class="contactTblSpan">Post Code/ZIP</span> </td>
+                        <td><span class="contactTblSpan">Country</span> <span class="red22">*</span></td>
+                      </tr>
+                      <tr>
+                        <td><input type="text" name="pin_code" class="contactTblTd" ></td>
+                        <td><input type="text" name="country" class="contactTblTd" ></td>
+                      </tr>
+                      <tr>
+                        <td colspan="2"><span class="contactTblSpan">Comments/Remarks </span></td>
+                      </tr>
+                      <tr>
+                        <td colspan="2">
+                        	<textarea rows="5" cols="36" class="contactTblTxa2" value="Comments ..." onfocus="(this.value == 'Comments ...') && (this.value = '')" onblur="(this.value == '') && (this.value = 'Comments ...')" name="masg" >Comments ...</textarea>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td colspan="2"><br><input type="checkbox" name="check1" checked> Subscribe to our Newsletters ( <input type="radio" name="htmlText" value="html" /> HTML <input type="radio" name="htmlText" value="plainText" /> Plain Text )</td>
+                      </tr>
+                      <tr>
+                        <td colspan="2"><span class="contactTblSpan" style="margin-top:15px;">I would like to receive regular updates about</span> </td>
+                      </tr>
+                      <tr>
+                        <td><input type="checkbox" name="check2" value="Yes"> Multi-Media Surveys</td>
+                        <td><input type="checkbox" name="check3" value="Yes"> Omnibus</td>
+                      </tr>
+                      <tr>
+                        <td><input type="checkbox" name="check4" value="Yes"> Target Group Index</td>
+                        <td><input type="checkbox" name="check5" value="Yes"> Ad-Spend Analysis</td>
+                      </tr>
+                      <tr>
+                        <td><input type="checkbox" name="check6" value="Yes"> TV Audience Ratings</td>
+                        <td><input type="checkbox" name="check7" value="Yes"> General Updates</td>
+                      </tr>
+                      <tr>
+                        <td colspan="2"><input type="submit" name="contactBtn" value="Submit" onclick="validate(); return false;" class="contactSbBtn" /></td>
+                      </tr>
+                      <tr>
+                      	<td colspan="2">
+                    	<?php
+							if(isset($_REQUEST['contmsg'])) 
+							{
+								echo $_REQUEST['contmsg'];
+							}
+						?>
+                        </td>
+                      </tr>
+                    </table>
+                </form>
+                <?php
+				}
+				else {
+				?>
+                <table>
+                  <tr>
+                    <td colspan="2">
+                        <span style="font-style:italic">"Thank you for contacting us. We appreciate you taking time to fill the request. We will revert back to you at our earliest."</span>
+                        <br><br>
+                        <span style="font-weight:bold;">PARC Marketing Team</span>
+                    </td>
+                  </tr>
+                </table>				
+				<?php
+				}
+				?>
+        	</div>        
+        
+        
+        
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<?php include_once("footer.html"); ?>
+<a href="contacts.html" class="contactMainLink">&nbsp;</a>
+</body>
+<!-- InstanceEnd --></html>

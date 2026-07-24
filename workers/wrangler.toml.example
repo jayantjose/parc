@@ -1,0 +1,14 @@
+name = "arabresearch-email"
+main = "send-email.js"
+compatibility_date = "2024-01-01"
+
+# Route the worker to your domain (configure after deploy)
+# routes = [{ pattern = "arabresearch.com/api/send-email", zone_name = "arabresearch.com" }]
+
+[vars]
+FROM_EMAIL = "admin@arabresearch.com"
+FROM_NAME = "Website Administrator"
+TO_EMAIL = "marketing@parc.ae"
+
+# Set BREVO_API_KEY as a secret:
+# wrangler secret put BREVO_API_KEY

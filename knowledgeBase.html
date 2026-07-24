@@ -1,0 +1,414 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><!-- InstanceBegin template="/Templates/welcome.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>  
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Pan Arab Research Center</title>
+<link rel="shortcut icon" href="images/title.png" />
+<![if !IE]>
+	<link rel="stylesheet" type="text/css" href="css/style_not4_ie.css" media="screen" />
+<![endif]>
+<![if gte IE 6]>
+	<link rel="stylesheet" type="text/css" href="css/style4_ie.css" media="screen" />
+<![endif]>
+<script type="text/javascript" src="js/jquery.min.1.9.1.js"></script>
+<script type="text/javascript">
+	$(function() {
+		$('#mainLeftMenuUl a').click(function() {
+			$('#contentLoader').load($(this).attr('href'));
+			return false;
+		});
+	});       
+</script>
+<link href="jquery.mCustomScrollbar.css" rel="stylesheet" />	
+<script>!window.jQuery && document.write(unescape('%3Cscript src="../js/minified/jquery-1.9.1.min.js"%3E%3C/script%3E'))</script>
+<script src="jquery.mCustomScrollbar.concat.min.js"></script>
+<script>
+	(function($){       
+		$(window).load(function(){
+			$("#content_1").mCustomScrollbar({
+				scrollButtons:{
+					enable:true
+				}
+			});
+		});
+	})(jQuery);
+</script>
+</head>
+<body>
+
+<script language="javascript" type="text/javascript" src="trackme.js"></script>
+
+<div id="topLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion3" -->
+<div id="top">
+  <div id="topWrapper">
+    	<a href="index.html"><img src="images/panLogo.jpg" class="logoImg" /></a>
+        <div id="topRightSocial">
+        	<a class="arabLink"><img src="images/arabicLink.png" style="visibility:hidden;" /></a>
+          	<div id="socialLink">
+                <a href="index.html" class="homeLink"><img src="images/home_icon.png" /></a>
+            </div>
+        </div>   
+		<div id="mainMenu">
+        	<ul class="mainMenuUl">
+            	<li><a href="aboutUs.html" class="unsel">ABOUT US</a></li>
+                <li><a href="marketingResearch.html" class="unsel">MARKETING RESEARCH</a></li>
+                <li><a href="mediaResearch.html" class="unsel">MEDIA RESEARCH</a></li>
+                <li><a href="syndicatedResearch.html" class="unsel">SYNDICATED RESEARCH</a></li>
+                <li><a href="knowledgeBase.html" class="selected">KNOWLEDGE BASE</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<!-- InstanceBeginEditable name="EditRegion2" -->
+<div id="aboutBanner">
+  <div id="aboutBannerWrapper">
+    	<img src="images/knowledgeBanner.jpg" />
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+<div id="WhiteLine">
+</div>
+<!-- InstanceBeginEditable name="EditRegion1" -->
+<div id="welcomeMiddle">
+	<div id="welcomeMiddleWrapper1">
+    	
+        	<div id="emailDiv">
+            	<link type='text/css' href='css/basic.css' rel='stylesheet' media='screen' />
+                <!--[if lt IE 7]>
+                	<link type='text/css' href='css/basic_ie.css' rel='stylesheet' media='screen' />
+                <![endif]-->
+                <script type="text/javascript">
+					function validEmail() {
+						document.downloadForm.email.value=document.getElementById('email_val').value;
+						var emailID = document.getElementById('email_val').value;
+					    atpos = emailID.indexOf("@");
+					    dotpos = emailID.lastIndexOf(".");
+					    if (atpos < 1 || ( dotpos - atpos < 2 )) 
+					    {
+						    alert("Please enter correct email ID")
+						    document.downloadForm.email_val.focus() ;
+						    return false;
+					    }
+					   
+						document.getElementById('basic2').click();
+								    
+					}
+                </script>
+                <form name="emailForm" >
+					
+                    <div id='basic-modal'>
+						
+                	</div>		
+                </form>
+                <script type="text/javascript">
+					function validate()
+						{
+						  var rv=true; 
+						   if( document.downloadForm.fname.value == "" ) {
+							 alert( "Please provide your first name!" );
+							 document.downloadForm.fname.focus() ;
+							 return false;
+						   }
+						   if( document.downloadForm.lname.value == "" ) {
+							 alert( "Please provide your last name!" );
+							 document.downloadForm.lname.focus() ;
+							 return false;
+						   }
+						   if( document.downloadForm.cnyname.value == "" ) {
+							 alert( "Please provide your company name!" );
+							 document.downloadForm.cnyname.focus() ;
+							 return false;
+						   }
+						   if( document.downloadForm.cname.value == "" ) {
+							 alert( "Please provide your country!" );
+							 document.downloadForm.cname.focus() ;;
+							 return false;
+						   }
+						   if( document.downloadForm.mobno.value == "" ||
+								   isNaN( document.downloadForm.mobno.value ) ||
+								   document.downloadForm.mobno.value.length <= 5 ) 
+						   {
+							 alert( "Please provide phone no in the format #####." );
+							 return false;
+						   }
+						   if( rv==true ) {
+						   	document.downloadForm.submit();
+						   }
+						}
+				</script>
+                <div id="basic-modal-content">
+                    <h3>Please Fill the Form</h3>
+                    <div id="knowledgeForm">
+                        <form name="downloadForm" action="knowledgeBase.html?submitBtn=1" method="post" enctype="multipart/form-data" >
+                            <table id="knowledgeTbl">
+                              <tr>
+                                <td>First Name <span style="color:#e43f3f;">*</span></td>
+                                <td>Last Name <span style="color:#e43f3f;">*</span></td>
+                              </tr>
+                              <tr>
+                                <td><input type="text" name="fname" class="knowledgeTblTd" value="" /></td>
+                                <td><input type="text" name="lname" class="knowledgeTblTd" value="" /></td>
+                              </tr>
+                              <tr>
+                                <td>Company Name <span style="color:#e43f3f;">*</span></td>
+                                <td>Country <span style="color:#e43f3f;">*</span></td>
+                              </tr>
+                              <tr>
+                                <td><input type="text" name="cnyname" class="knowledgeTblTd" value="" /></td>
+                                <td><input type="text" name="cname" class="knowledgeTblTd"  value=""/></td>
+                              </tr>
+                              <tr>
+                                <td >Phone/Mobile <span style="color:#e43f3f;">*</span></td>
+                                <td >Email <span style="color:#e43f3f;">*</span></td>
+                              </tr>
+                              <tr>
+                                <td><input type="text" name="mobno" class="knowledgeTblTd" value="" /></td>
+                                <td><input type="text" name="email" id="email" class="knowledgeTblTd" value="" /></td>
+                              </tr>
+                              <tr>
+                                <td colspan="2"><input type="submit" name="submitBtn" value="Submit" onclick="validate(); return false;" class="knwsubmitBtn" /></td>
+                              </tr>                          
+                        	</table>
+                        </form>
+                    </div>
+                </div>
+                <script type='text/javascript' src='js/jquery.js'></script>
+				<script type='text/javascript' src='js/jquery.simplemodal.js'></script>
+                <script type='text/javascript' src='js/basic.js'></script>
+                
+            </div>
+        <div id="downloadingDiv">
+        	<div id="downloadLeft">
+                <div id="parcProfDiv">
+                	<div id="iconHD">
+                    	<img src="images/Parc_Icon1.jpg" class="iconImg" />
+                        <h1 class="iconMainHD">PARC Profile </h1>
+                    </div>
+                    <div id="downLinksDiv">
+                    	<a href="PARCProfile.pps" target="_blank" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;PARC – Profile</a>
+                        <a href="PARCMarRes.pps" target="_blank" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;PARC – Marketing Research Services</a>
+                        <a href="PARCBookY2007.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;PARC – Y2007 Year Book</a><br />
+                    </div>
+                </div>
+                <div id="tgaDiv">
+                	<div id="iconHD">
+                    	<img src="images/Tiff_Icon.jpg" class="iconImg" />
+                        <h1 class="iconMainHD">Target Group Index </h1>
+                    </div>
+                    <div id="downLinksDiv">
+                    	<a href="" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;TGI Arabia - Overview</a>
+                        <a href="" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;GI Airlines & Travel Sector - Case Study</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;TGI Sample Report - Juices Consumers</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;TGI Arabia Y2007</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;TGI – Market Overview</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;TGI – User Profiles</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;TGI – Brand Scenario</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;TGI – Competitive Environment</a><br />
+                    </div>
+                </div>
+                <div id="nprDiv">
+                	<div id="iconHD">
+                    	<img src="images/Newspaper_Icon.jpg" class="iconImg" />
+                        <h1 class="iconMainHD">News & PR Monitoring </h1>
+                    </div>
+                    <div id="downLinksDiv">
+                    	<a href="" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;Newslog - News & PR Monitoring</a>
+                        <a href="" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;Newslog Flyer Y2007</a>
+                        <a href="" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;Newslog for Banks</a><br />
+                    </div>
+                </div>
+
+
+			    <div id="nprDiv">
+                	<div id="iconHD">
+	                    <img src="images/Newspaper_Icon.jpg" class="iconImg" />
+                	  <h1 class="iconMainHD">AD Spend Reports</h1>
+                  </div>
+                    <div id="downLinksDiv">
+                    	<a href="Analysis_cars_jan2sep.pdf" target="_blank" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;Automotive AD Spend Report Jan-Sep 2013 - Summary</a>
+                    </div>
+                    
+              </div>
+                
+                <div id="tvarDiv">
+                	<div id="iconHD">
+                    	<img src="images/TVAudience_Icon.jpg" class="iconImg" />
+                        <h1 class="iconMainHD">TV Audience Ratings </h1>
+                    </div>
+                    <div id="downLinksDiv">
+                    	<a href="" class="downLinks"><img src="images/PowerPoint_Logo.gif"> &nbsp;TV Audience Ratings - Saudi Arabia</a>
+                    </div>
+    			</div>
+                
+            </div>
+            <div id="downloadRight">
+            	<div id="amrDiv">
+                	<div id="iconHD1">
+                    	<img src="images/AdvertisingMonitoring_Icon.jpg" class="iconImg" />
+                        <h1 class="iconMainHD">Advertising Monitoring Reports </h1>
+                    </div>
+                    <div id="downLinksDiv">
+                    	<h2 class="downloadHd2">Y2014 Analysis Reports</h2>
+                        <table id="adrTbl1">
+                          <tr>
+                            <td class="topTd">Market</td>
+                            <td class="topTd">Advertising Markets Index</td>
+                            <td class="topTd">Space Allocation & Positioning Index </td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">All Markets </td>
+                            <td class="otherTd"><a href="PDF/allmktjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaallmktjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">GCC</td>
+                            <td class="otherTd"><a href="PDF/gccjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asagccjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Pan Arab</td>
+                            <td class="otherTd"><a href="PDF/panjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asapanjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Levant</td>
+                            <td class="otherTd"><a href="PDF/levjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asalevjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Saudi Arabia </td>
+                            <td class="otherTd"><a href="PDF/ksajan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaksajan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">UAE</td>
+                            <td class="otherTd"><a href="PDF/uaejan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asauaejan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Kuwait</td>
+                            <td class="otherTd"><a href="PDF/kuwjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asakuwjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Bahrain</td>
+                            <td class="otherTd"><a href="PDF/bahjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asabahjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Oman</td>
+                            <td class="otherTd"><a href="PDF/omnjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaomnjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Qatar</td>
+                            <td class="otherTd"><a href="PDF/qatjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaqatjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Lebanon</td>
+                            <td class="otherTd"><a href="PDF/lebjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asalebjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Egypt</td>
+                            <td class="otherTd"><a href="PDF/egyjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaegyjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Jordan</td>
+                            <td class="otherTd"><a href="PDF/jorjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asajorjan-sep14.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                        </table>  
+                        <a href="PDF/summaryjan-sep2014" target="_blank" class="downLinks" style="margin-top:10px;"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;Y2014 Summary Report</a>                 
+                    </div>
+                    <div id="downLinksDiv">
+                    	<h2 class="downloadHd2">Y2013 Reports</h2>
+                        <table id="adrTbl1">
+                          <tr>
+                            <td class="topTd">Market</td>
+                            <td class="topTd">Advertising Markets Index</td>
+                            <td class="topTd">Space Allocation & Positioning Index </td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">All Markets </td>
+                            <td class="otherTd"><a href="PDF/allmktjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaallmktjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">GCC</td>
+                            <td class="otherTd"><a href="PDF/gccjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asagccjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Pan Arab</td>
+                            <td class="otherTd"><a href="PDF/panjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asapanjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Levant</td>
+                            <td class="otherTd"><a href="PDF/levjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asalevjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Saudi Arabia </td>
+                            <td class="otherTd"><a href="PDF/ksajan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaksajan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">UAE</td>
+                            <td class="otherTd"><a href="PDF/uaejan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asauaejan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Kuwait</td>
+                            <td class="otherTd"><a href="PDF/kuwjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asakuwjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Bahrain</td>
+                            <td class="otherTd"><a href="PDF/bahjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asabahjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Oman</td>
+                            <td class="otherTd"><a href="PDF/omnjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaomnjan-dec13.pdf" target="_blank"  target="_blank"class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Qatar</td>
+                            <td class="otherTd"><a href="PDF/qatjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a <a href="PDF/asaqatjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Lebanon</td>
+                            <td class="otherTd"><a href="PDF/lebjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asalebjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Egypt</td>
+                            <td class="otherTd"><a href="PDF/egyjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asaegyjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                          <tr>
+                            <td class="otherTd">Jordan</td>
+                            <td class="otherTd"><a href="PDF/jorjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon1"></a></td>
+                            <td class="otherTd"><a href="PDF/asajorjan-dec13.pdf" target="_blank" class="downLinks"><img src="images/PdfICON.gif" class="pdfIcon2"></a></td>
+                          </tr>
+                        </table>  
+                        <a href="PDF/summaryjan-dec2013.pdf" target="_blank" class="downLinks" style="margin-top:10px;"><img src="images/PdfICON.gif" class="pdfIcon"> &nbsp;Y2013 Summary Report</a>                 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- InstanceEndEditable -->
+
+<a href="contacts.html" class="contactMainLink">&nbsp;</a>
+</body>
+<!-- InstanceEnd --></html>
