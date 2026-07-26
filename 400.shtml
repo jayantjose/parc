@@ -3,7 +3,7 @@
 <TITLE>400 Bad Request</TITLE>
 </HEAD>
 <BODY>
-<H1>Bad Request</H1>
+<H1>Bad Request s</H1>
 Your browser sent a request that this server could not understand.
 <P>
 Client sent malformed Host header
